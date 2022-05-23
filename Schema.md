@@ -25,8 +25,9 @@
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
-| date    | date   | not null |
+| date    | date   | not null | |
 | user_id          | integer   | not null, foreign_key   |
 | task_id        | integer   | not null, foreign_key   |
+| done | boolean | not null |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  |                       |
