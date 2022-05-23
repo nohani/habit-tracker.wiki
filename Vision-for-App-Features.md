@@ -15,7 +15,7 @@
   * Maintains state of marked tasks for the month, preventing from marking "future"
   * Shows the current day
 
-5. Brainstorm: Data Visualization for tasks done/habits done
+5. BRAINSTORM: Data Visualization for tasks done/habits done
  * Monthly Report of tasks done
  * Some sort of chart that shows overlap of tasks for each day in a month
 
